@@ -126,7 +126,8 @@
    "cortes",
    "streamer"
   ],
-  "status": "aguardando"
+  "status": "postando",
+  "travado_em": "2026-11-28T21:01:10Z"
  },
  {
   "id": "433c2b86f5",
