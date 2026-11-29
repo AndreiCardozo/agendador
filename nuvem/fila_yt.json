@@ -434,5 +434,20 @@
    "reacao"
   ],
   "status": "aguardando"
+ },
+ {
+  "id": "09eb51247e",
+  "horario_utc": "2026-12-05T14:00:00Z",
+  "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/yt-fila/yt_09eb51247e.mp4",
+  "titulo": "LUCÍA CONTA PRO JASON QUE ELE É PAI #shorts",
+  "descricao": "O Jason é PAI no GTA 6?! 😱👶 #gta6 #gtavi #gabepeixe #cortes #gta\n\nCréditos ao streamer gabepeixe",
+  "tags": [
+   "gta6",
+   "gtavi",
+   "gabepeixe",
+   "cortes",
+   "gta"
+  ],
+  "status": "aguardando"
  }
 ]
