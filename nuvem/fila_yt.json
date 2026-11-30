@@ -31,8 +31,11 @@
    "coringa",
    "cortes"
   ],
-  "status": "postando",
-  "travado_em": "2026-11-30T00:01:29Z"
+  "status": "postado",
+  "travado_em": "2026-11-30T00:01:29Z",
+  "link": "https://youtube.com/shorts/iEoAnZVprFk",
+  "erro": "",
+  "quando": "2026-11-30 00:01 UTC"
  },
  {
   "id": "05ee3e62cb",
