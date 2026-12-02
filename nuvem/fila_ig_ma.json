@@ -52,5 +52,14 @@
   "titulo": "O Nordeste saiu do Brasil",
   "status": "aguardando",
   "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e0aacb0bfa_capa.jpg"
+ },
+ {
+  "id": "a87200d472",
+  "horario_utc": "2026-12-08T21:00:00Z",
+  "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/a87200d472.mp4",
+  "legenda": "O Sul virou um país",
+  "titulo": "O Sul virou um país",
+  "status": "aguardando",
+  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/a87200d472_capa.jpg"
  }
 ]
