@@ -79,5 +79,14 @@
   "titulo": "A Amazônia virou um país",
   "status": "aguardando",
   "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e9e1b4fd1c_capa.jpg"
+ },
+ {
+  "id": "161713fc20",
+  "horario_utc": "2026-12-11T21:00:00Z",
+  "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/161713fc20.mp4",
+  "legenda": "O Rio virou um país",
+  "titulo": "O Rio virou um país",
+  "status": "aguardando",
+  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/161713fc20_capa.jpg"
  }
 ]
