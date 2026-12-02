@@ -221,7 +221,8 @@
    "cortes",
    "gta"
   ],
-  "status": "aguardando"
+  "status": "postando",
+  "travado_em": "2026-12-02T00:01:27Z"
  },
  {
   "id": "d6c8fbb52a",
