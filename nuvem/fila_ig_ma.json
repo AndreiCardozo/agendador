@@ -70,5 +70,14 @@
   "titulo": "São Paulo virou um país",
   "status": "aguardando",
   "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/388ad2221a_capa.jpg"
+ },
+ {
+  "id": "e9e1b4fd1c",
+  "horario_utc": "2026-12-10T21:00:00Z",
+  "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e9e1b4fd1c.mp4",
+  "legenda": "A Amazônia virou um país",
+  "titulo": "A Amazônia virou um país",
+  "status": "aguardando",
+  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e9e1b4fd1c_capa.jpg"
  }
 ]
