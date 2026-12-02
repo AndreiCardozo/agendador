@@ -43,5 +43,14 @@
   "titulo": "Todo brasileiro passou a receber mil reais por mês… e o preço do arroz disparou 💰",
   "status": "aguardando",
   "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/45512472ec_capa.jpg"
+ },
+ {
+  "id": "e0aacb0bfa",
+  "horario_utc": "2026-12-07T21:00:00Z",
+  "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e0aacb0bfa.mp4",
+  "legenda": "O Nordeste saiu do Brasil",
+  "titulo": "O Nordeste saiu do Brasil",
+  "status": "aguardando",
+  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e0aacb0bfa_capa.jpg"
  }
 ]
