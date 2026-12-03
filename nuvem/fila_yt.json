@@ -145,8 +145,11 @@
    "cortes",
    "historico"
   ],
-  "status": "postando",
-  "travado_em": "2026-12-03T18:01:54Z"
+  "status": "postado",
+  "travado_em": "2026-12-03T18:01:54Z",
+  "link": "https://youtube.com/shorts/Ufrm0MfUnKo",
+  "erro": "",
+  "quando": "2026-12-03 18:01 UTC"
  },
  {
   "id": "4ed7608c59",
