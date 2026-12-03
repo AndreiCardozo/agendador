@@ -145,7 +145,8 @@
    "cortes",
    "historico"
   ],
-  "status": "aguardando"
+  "status": "postando",
+  "travado_em": "2026-12-03T18:01:54Z"
  },
  {
   "id": "4ed7608c59",
