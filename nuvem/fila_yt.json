@@ -88,8 +88,11 @@
    "cortes",
    "graficos"
   ],
-  "status": "postando",
-  "travado_em": "2026-12-03T00:02:01Z"
+  "status": "postado",
+  "travado_em": "2026-12-03T00:02:01Z",
+  "link": "https://youtube.com/shorts/NPABLIA2AV8",
+  "erro": "",
+  "quando": "2026-12-03 00:02 UTC"
  },
  {
   "id": "dea4021787",
