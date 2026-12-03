@@ -107,8 +107,11 @@
    "cortes",
    "fimdomundo"
   ],
-  "status": "postando",
-  "travado_em": "2026-12-03T12:02:04Z"
+  "status": "postado",
+  "travado_em": "2026-12-03T12:02:04Z",
+  "link": "https://youtube.com/shorts/MxMfYXLmTDo",
+  "erro": "",
+  "quando": "2026-12-03 12:02 UTC"
  },
  {
   "id": "1c4f557e32",
