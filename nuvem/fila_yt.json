@@ -107,7 +107,8 @@
    "cortes",
    "fimdomundo"
   ],
-  "status": "aguardando"
+  "status": "postando",
+  "travado_em": "2026-12-03T12:02:04Z"
  },
  {
   "id": "1c4f557e32",
