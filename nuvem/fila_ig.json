@@ -135,8 +135,9 @@
   "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila/97bb0f5248.mp4",
   "legenda": "GABEPEIXE MUDOU O VISUAL E FICOU COM CARA DE PSICO\n\nO Gabepeixe deixou o Jason com cara de vagabundo no GTA 6 💈😂 #gta6 #gtavi #gabepeixe #cortes #gta\n\nCréditos ao streamer gabepeixe",
   "titulo": "GABEPEIXE MUDOU O VISUAL E FICOU COM CARA DE PSICO",
-  "status": "postando",
-  "travado_em": "2026-12-04T17:00:49Z"
+  "status": "erro",
+  "travado_em": "2026-12-04T17:00:49Z",
+  "erro": "Instagram recusou o vídeo: Error: Media upload has failed with error code 2207082"
  },
  {
   "id": "729b883352",
