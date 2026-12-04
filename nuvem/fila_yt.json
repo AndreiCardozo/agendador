@@ -183,8 +183,11 @@
    "vicecity",
    "cortes"
   ],
-  "status": "postando",
-  "travado_em": "2026-12-04T12:01:22Z"
+  "status": "postado",
+  "travado_em": "2026-12-04T12:01:22Z",
+  "link": "https://youtube.com/shorts/bZ9L5pkicA4",
+  "erro": "",
+  "quando": "2026-12-04 12:01 UTC"
  },
  {
   "id": "74b2a9c8fb",
