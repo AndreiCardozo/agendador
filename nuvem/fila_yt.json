@@ -279,8 +279,11 @@
    "reddead",
    "cortes"
   ],
-  "status": "postando",
-  "travado_em": "2026-12-04T23:01:36Z"
+  "status": "postado",
+  "travado_em": "2026-12-04T23:01:36Z",
+  "link": "https://youtube.com/shorts/e2BUUqxDFAw",
+  "erro": "",
+  "quando": "2026-12-04 23:01 UTC"
  },
  {
   "id": "d9ed682d42",
