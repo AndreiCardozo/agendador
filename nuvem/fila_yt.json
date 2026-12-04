@@ -202,8 +202,11 @@
    "review",
    "cortes"
   ],
-  "status": "postando",
-  "travado_em": "2026-12-04T15:01:37Z"
+  "status": "postado",
+  "travado_em": "2026-12-04T15:01:37Z",
+  "link": "https://youtube.com/shorts/5Ofj7BKPZ6g",
+  "erro": "",
+  "quando": "2026-12-04 15:01 UTC"
  },
  {
   "id": "97bb0f5248",
