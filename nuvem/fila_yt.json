@@ -317,7 +317,8 @@
    "cortes",
    "reacao"
   ],
-  "status": "aguardando"
+  "status": "postando",
+  "travado_em": "2026-12-05T12:02:29Z"
  },
  {
   "id": "09eb51247e",
