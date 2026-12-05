@@ -317,8 +317,11 @@
    "cortes",
    "reacao"
   ],
-  "status": "postando",
-  "travado_em": "2026-12-05T12:02:29Z"
+  "status": "postado",
+  "travado_em": "2026-12-05T12:02:29Z",
+  "link": "https://youtube.com/shorts/Z8YHdGpZiJ0",
+  "erro": "",
+  "quando": "2026-12-05 12:02 UTC"
  },
  {
   "id": "09eb51247e",
