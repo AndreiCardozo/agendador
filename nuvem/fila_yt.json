@@ -355,7 +355,8 @@
    "easteregg",
    "cortes"
   ],
-  "status": "aguardando"
+  "status": "postando",
+  "travado_em": "2026-12-05T16:02:48Z"
  },
  {
   "id": "38aabd1342",
