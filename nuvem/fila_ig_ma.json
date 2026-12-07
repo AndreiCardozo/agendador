@@ -70,8 +70,9 @@
   "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e0aacb0bfa.mp4",
   "legenda": "O Nordeste saiu do Brasil",
   "titulo": "O Nordeste saiu do Brasil",
-  "status": "aguardando",
-  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e0aacb0bfa_capa.jpg"
+  "status": "postando",
+  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/e0aacb0bfa_capa.jpg",
+  "travado_em": "2026-12-07T21:00:25Z"
  },
  {
   "id": "a87200d472",
