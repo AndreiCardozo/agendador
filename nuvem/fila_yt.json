@@ -431,7 +431,8 @@
    "cortes",
    "reacao"
   ],
-  "status": "aguardando"
+  "status": "postando",
+  "travado_em": "2026-12-08T17:32:03Z"
  },
  {
   "id": "f984867da1",
