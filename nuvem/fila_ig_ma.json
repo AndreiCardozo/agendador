@@ -5,8 +5,9 @@
   "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/a87200d472.mp4",
   "legenda": "O Sul virou um país",
   "titulo": "O Sul virou um país",
-  "status": "aguardando",
-  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/a87200d472_capa.jpg"
+  "status": "postando",
+  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/a87200d472_capa.jpg",
+  "travado_em": "2026-12-08T21:00:05Z"
  },
  {
   "id": "388ad2221a",
