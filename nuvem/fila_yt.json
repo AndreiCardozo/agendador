@@ -542,7 +542,8 @@
    "gta",
    "cortes"
   ],
-  "status": "aguardando"
+  "status": "postando",
+  "travado_em": "2026-12-09T14:01:29Z"
  },
  {
   "id": "db8963ff53",
