@@ -18,8 +18,9 @@
   "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/388ad2221a.mp4",
   "legenda": "São Paulo virou um país",
   "titulo": "São Paulo virou um país",
-  "status": "aguardando",
-  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/388ad2221a_capa.jpg"
+  "status": "postando",
+  "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/388ad2221a_capa.jpg",
+  "travado_em": "2026-12-09T21:00:47Z"
  },
  {
   "id": "e9e1b4fd1c",
