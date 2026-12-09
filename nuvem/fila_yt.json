@@ -505,8 +505,11 @@
    "gta",
    "cortes"
   ],
-  "status": "postando",
-  "travado_em": "2026-12-09T01:31:59Z"
+  "status": "postado",
+  "travado_em": "2026-12-09T01:31:59Z",
+  "link": "https://youtube.com/shorts/BVi7lFLyp9I",
+  "erro": "",
+  "quando": "2026-12-09 01:32 UTC"
  },
  {
   "id": "c466802727",
