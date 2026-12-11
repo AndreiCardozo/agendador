@@ -44,9 +44,12 @@
   "video_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/161713fc20.mp4",
   "legenda": "O Rio virou um país",
   "titulo": "O Rio virou um país",
-  "status": "postando",
+  "status": "postado",
   "capa_url": "https://github.com/AndreiCardozo/agendador/releases/download/ig-fila_ma/161713fc20_capa.jpg",
-  "travado_em": "2026-12-11T21:00:48Z"
+  "travado_em": "2026-12-11T21:00:48Z",
+  "link": "https://www.instagram.com/reel/Dg0pWfbxOGN/",
+  "erro": "",
+  "quando": "2026-12-11 21:02 UTC"
  },
  {
   "id": "f3a44dede8",
